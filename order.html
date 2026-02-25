@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>สั่งซื้อสินค้า</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛒 สั่งซื้อไอศกรีม</h1>
+</header>
+
+<nav>
+    <a href="index.html">หน้าแรก</a>
+    <a href="order.html">สั่งซื้อ</a>
+    <a href="payment.html">ชำระเงิน</a>
+</nav>
+
+<div class="container">
+
+<form action="payment.html">
+    <label>ชื่อ-นามสกุล</label><br>
+    <input type="text" required><br>
+
+    <label>เลือกรสชาติ</label><br>
+    <select required>
+        <option>วานิลลา</option>
+        <option>ช็อกโกแลต</option>
+        <option>สตรอว์เบอร์รี</option>
+        <option>มัทฉะ</option>
+        <option>มิ้นท์ช็อกชิป</option>
+        <option>คุกกี้แอนด์ครีม</option>
+        <option>ช็อกโกแลตชิป</option>
+        <option>มะม่วง</option>
+        <option>บลูเบอร์รี</option>
+        <option>ชาไทย</option>
+    </select><br>
+
+    <label>จำนวน</label><br>
+    <input type="number" min="1" value="1"><br><br>
+
+    <button type="submit">ยืนยันการสั่งซื้อ</button>
+</form>
+
+</div>
+
+<footer>
+    © 2026 Sweet Ice Cream Shop
+</footer>
+
+</body>
+</html>
